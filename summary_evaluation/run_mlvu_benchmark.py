@@ -602,7 +602,7 @@ def run_evaluation(
     print(f"Found {len(video_files)} videos to process")
     
     # Detailed summary prompt
-    question = "Please provide a comprehensive and detailed summary of what happens in this video. Include descriptions of the setting, characters, actions, dialogue, visual elements, atmosphere, and any important details you observe."
+    question = "Please summarize this video, including its main content."
     
     results = []
     for idx, video_name in enumerate(tqdm(video_files, desc=f"Processing videos")):
