@@ -441,7 +441,7 @@ def generate_idefics2(model, processor, frames, question):
         {
             "role": "user",
             "content": [{"type": "image"} for _ in selected_frames] + 
-                       [{"type": "text", "text": f"These are frames from a video. {question}"}]
+                       [{"type": "text", "text": f"{question}"}]
         }
     ]
     
